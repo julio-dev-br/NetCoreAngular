@@ -1,0 +1,10 @@
+[
+    {
+        "name":"Angular Speedster Board 2000",
+        "Description":"Lorem Ipsum é simplesmente uma simulação de texto da indústria tipográfica e de impressos, e vem sendo utilizado desde o século XVI",
+        "Price":200,
+        "PictureUrl":"images/products/sb-ang1.png",
+        "ProductTypeId":1,
+        "ProductBrandId":1
+    }
+]
